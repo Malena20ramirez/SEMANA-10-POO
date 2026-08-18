@@ -1,0 +1,14 @@
+[
+    {
+        "id_producto": 1,
+        "nombre": "Seco de Pollo",
+        "precio": 3.5,
+        "categoria": "Plato Fuerte"
+    },
+    {
+        "id_producto": 2,
+        "nombre": "Jugo de Maracuyá",
+        "precio": 1.5,
+        "categoria": "Bebida"
+    }
+]
